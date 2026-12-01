@@ -47,16 +47,27 @@
   <main class="seccion-catalogo">
     <h2>Nuestros Productos y Servicios</h2>
 
+    <!-- Anclas invisibles: al abrir productos.html#perros o productos.html#gatos se aplica el filtro -->
+    <div id="perros"></div>
+    <div id="gatos"></div>
+
+    <!-- Filtros rápidos por tipo de mascota -->
+    <div class="filtros-catalogo">
+      <a href="productos.html" class="btn-filtro btn-todos">Todos</a>
+      <a href="#perros" class="btn-filtro filtro-p">Solo Perros</a>
+      <a href="#gatos" class="btn-filtro filtro-g">Solo Gatos</a>
+    </div>
+
     <!-- Tabla sin bordes: cada celda (td) es un producto. Al señalarla con el
          mouse cambia de color y aparece la imagen sustituta.
-         Dos filas (tr) de 3 productos (td). Los botones llevan a Contáctanos.
+         Fila 1: perros. Fila 2: gatos. Los botones llevan a Contáctanos.
          Todas las celdas tienen la misma estructura (Regla CARP: Repetición).
          Etiquetas rojas de oferta sobre la foto y botones naranjas con letras
          oscuras (Regla CARP: Contraste). -->
     <table class="tabla-productos">
       <tbody>
-        <!-- ----- Fila 1 ----- -->
-        <tr>
+        <!-- ----- Fila 1: productos y servicios para perros ----- -->
+        <tr class="fila-perros">
           <td>
             <span class="etiqueta">-15% DTO</span>
             <div class="imagenes">
@@ -66,16 +77,6 @@
             <h3>Alimento Orgánico Adulto</h3>
             <p>Nutrición balanceada libre de granos con salmón y vegetales.</p>
             <p class="precio">$45.00</p>
-            <button type="button" class="btn-producto" onclick="window.location.href='contactanos.html'">Agregar al carrito</button>
-          </td>
-          <td>
-            <div class="imagenes">
-              <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?w=400" alt="Cama ortopédica" class="img-base">
-              <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=400" alt="Mascota durmiendo" class="img-sustituta">
-            </div>
-            <h3>Cama Ortopédica Confort</h3>
-            <p>Espuma viscoelástica ideal para el descanso articular.</p>
-            <p class="precio">$60.00</p>
             <button type="button" class="btn-producto" onclick="window.location.href='contactanos.html'">Agregar al carrito</button>
           </td>
           <td>
@@ -89,10 +90,6 @@
             <p class="precio">$22.00</p>
             <button type="button" class="btn-producto" onclick="window.location.href='contactanos.html'">Agregar al carrito</button>
           </td>
-        </tr>
-
-        <!-- ----- Fila 2 ----- -->
-        <tr>
           <td>
             <div class="imagenes">
               <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=400" alt="Baño y estética" class="img-base">
@@ -102,6 +99,20 @@
             <p>Baño con shampoo hipoalergénico, corte de pelo y uñas.</p>
             <p class="precio">$35.00</p>
             <button type="button" class="btn-producto" onclick="window.location.href='contactanos.html'">Agendar cita</button>
+          </td>
+        </tr>
+
+        <!-- ----- Fila 2: productos y servicios para gatos ----- -->
+        <tr class="fila-gatos">
+          <td>
+            <div class="imagenes">
+              <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?w=400" alt="Cama ortopédica" class="img-base">
+              <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=400" alt="Mascota durmiendo" class="img-sustituta">
+            </div>
+            <h3>Cama Ortopédica Confort</h3>
+            <p>Espuma viscoelástica ideal para el descanso articular.</p>
+            <p class="precio">$60.00</p>
+            <button type="button" class="btn-producto" onclick="window.location.href='contactanos.html'">Agregar al carrito</button>
           </td>
           <td>
             <span class="etiqueta">-20% DTO</span>
