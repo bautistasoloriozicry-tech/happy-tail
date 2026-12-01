@@ -1,0 +1,86 @@
+<!doctype html>
+<!-- =========================================================
+     PROYECTO FINAL - DISEÑO GRÁFICO  |  Happy Tail
+     Página: QUIÉNES SOMOS (quienes-somos.html)
+     Presentación de la tienda, su objetivo y sus valores.
+     ========================================================= -->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiénes Somos | Happy Tail</title>
+  <!-- Hoja de estilos única del sitio -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+  <!-- ==================== ENCABEZADO COMPARTIDO EN LAS 4 PÁGINAS ==================== -->
+  <!-- Logo, nombre y eslogan idénticos en todas las páginas (Regla CARP: Repetición) -->
+  <header class="encabezado-principal">
+    <div class="contenedor-marca">
+      <!-- Al hacer clic en el logo o el nombre se regresa al Inicio -->
+      <a href="index.html">
+        <div class="marco-logo">
+          <img src="logo.jpg" alt="Logotipo de Happy Tail - Perro y gato formando un corazón" class="logo-empresa">
+        </div>
+        <div class="textos-marca">
+          <h1>Happy Tail</h1>
+          <p>Artículos y servicios premium para tu mascota</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- Menú de navegación hecho con una lista (ul/li); "activo" marca la página actual -->
+    <nav class="menu-navegacion" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="quienes-somos.html" class="activo">Quiénes Somos</a></li>
+        <li><a href="productos.html">Productos y Servicios</a></li>
+        <li><a href="contactanos.html">Contáctanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <!-- ==================== CONTENIDO: QUIÉNES SOMOS ==================== -->
+  <main class="contenedor-principal">
+
+    <!-- Tarjeta blanca igual a las de las demás páginas (Regla CARP: Repetición) -->
+    <section class="quienes-somos">
+      <h2>¿Quiénes somos?</h2>
+
+      <p>
+        En Happy Tail somos una tienda de mascotas dedicada a ofrecer
+        productos y accesorios para el cuidado y bienestar de nuestros
+        amigos de cuatro patas.
+      </p>
+
+      <p>
+        Nuestro objetivo es brindar a los dueños de mascotas todo lo
+        necesario para consentirlas, desde alimentos y juguetes hasta
+        accesorios que hagan su vida más cómoda y feliz.
+      </p>
+
+      <p>
+        Nos apasiona el amor por los animales y creemos que cada mascota
+        merece recibir atención, cariño y los mejores cuidados.
+        Por eso, en Happy Tail buscamos ofrecer productos de calidad
+        y una atención amable para nuestros clientes.
+      </p>
+
+      <!-- Lema final en naranja para que destaque (Regla CARP: Contraste) -->
+      <h3 class="lema-final">¡Porque su felicidad también es la nuestra!</h3>
+    </section>
+
+  </main>
+
+
+  <!-- ==================== PIE DE PÁGINA COMPARTIDO (LAYOUT CSS) ==================== -->
+  <!-- Misma barra verde del encabezado con los nombres del equipo (Repetición) -->
+  <footer class="pie-pagina">
+    <p>Desarrollado por: Sebastián, Anaís, Alex y Zicri</p>
+  </footer>
+
+</body>
+</html>

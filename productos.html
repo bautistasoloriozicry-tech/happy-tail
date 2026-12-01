@@ -1,0 +1,140 @@
+<!doctype html>
+<!-- =========================================================
+     PROYECTO FINAL - DISEÑO GRÁFICO  |  Happy Tail
+     Página: PRODUCTOS Y SERVICIOS (productos.html)
+     Catálogo de 6 productos y servicios en una tabla sin bordes con imagen sustituta.
+     ========================================================= -->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Productos y Servicios | Happy Tail</title>
+  <!-- Hoja de estilos única del sitio -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+  <!-- ==================== ENCABEZADO COMPARTIDO EN LAS 4 PÁGINAS ==================== -->
+  <!-- Logo, nombre y eslogan idénticos en todas las páginas (Regla CARP: Repetición) -->
+  <header class="encabezado-principal">
+    <div class="contenedor-marca">
+      <!-- Al hacer clic en el logo o el nombre se regresa al Inicio -->
+      <a href="index.html">
+        <div class="marco-logo">
+          <img src="logo.jpg" alt="Logotipo de Happy Tail - Perro y gato formando un corazón" class="logo-empresa">
+        </div>
+        <div class="textos-marca">
+          <h1>Happy Tail</h1>
+          <p>Artículos y servicios premium para tu mascota</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- Menú de navegación hecho con una lista (ul/li); "activo" marca la página actual -->
+    <nav class="menu-navegacion" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+        <li><a href="productos.html" class="activo">Productos y Servicios</a></li>
+        <li><a href="contactanos.html">Contáctanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <!-- ==================== CONTENIDO: CATÁLOGO ==================== -->
+  <main class="seccion-catalogo">
+    <h2>Nuestros Productos y Servicios</h2>
+
+    <!-- Tabla sin bordes: cada celda (td) es un producto. Al señalarla con el
+         mouse cambia de color y aparece la imagen sustituta.
+         Dos filas (tr) de 3 productos (td). Los botones llevan a Contáctanos.
+         Todas las celdas tienen la misma estructura (Regla CARP: Repetición).
+         Etiquetas rojas de oferta sobre la foto y botones naranjas con letras
+         oscuras (Regla CARP: Contraste). -->
+    <table class="tabla-productos">
+      <tbody>
+        <!-- ----- Fila 1 ----- -->
+        <tr>
+          <td>
+            <span class="etiqueta">-15% DTO</span>
+            <div class="imagenes">
+              <img src="https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=400" alt="Alimento orgánico" class="img-base">
+              <img src="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?w=400" alt="Perro comiendo" class="img-sustituta">
+            </div>
+            <h3>Alimento Orgánico Adulto</h3>
+            <p>Nutrición balanceada libre de granos con salmón y vegetales.</p>
+            <p class="precio">$45.00</p>
+            <button type="button" class="btn-producto" onclick="window.location.href='contactanos.html'">Agregar al carrito</button>
+          </td>
+          <td>
+            <div class="imagenes">
+              <img src="https://images.unsplash.com/photo-1591946614720-90a587da4a36?w=400" alt="Cama ortopédica" class="img-base">
+              <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=400" alt="Mascota durmiendo" class="img-sustituta">
+            </div>
+            <h3>Cama Ortopédica Confort</h3>
+            <p>Espuma viscoelástica ideal para el descanso articular.</p>
+            <p class="precio">$60.00</p>
+            <button type="button" class="btn-producto" onclick="window.location.href='contactanos.html'">Agregar al carrito</button>
+          </td>
+          <td>
+            <span class="etiqueta">¡OFERTA!</span>
+            <div class="imagenes">
+              <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?w=400" alt="Set de juguetes" class="img-base">
+              <img src="https://images.unsplash.com/photo-1535930891776-0c2dfb7fda1a?w=400" alt="Perro jugando" class="img-sustituta">
+            </div>
+            <h3>Kit Juguetes Interactivos</h3>
+            <p>Cuerdas y pelotas resistentes para estimular su mente.</p>
+            <p class="precio">$22.00</p>
+            <button type="button" class="btn-producto" onclick="window.location.href='contactanos.html'">Agregar al carrito</button>
+          </td>
+        </tr>
+
+        <!-- ----- Fila 2 ----- -->
+        <tr>
+          <td>
+            <div class="imagenes">
+              <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=400" alt="Baño y estética" class="img-base">
+              <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=400" alt="Perro recién bañado" class="img-sustituta">
+            </div>
+            <h3>Servicio de Spa y Estética</h3>
+            <p>Baño con shampoo hipoalergénico, corte de pelo y uñas.</p>
+            <p class="precio">$35.00</p>
+            <button type="button" class="btn-producto" onclick="window.location.href='contactanos.html'">Agendar cita</button>
+          </td>
+          <td>
+            <span class="etiqueta">-20% DTO</span>
+            <div class="imagenes">
+              <img src="https://images.unsplash.com/photo-1628009368231-7bb7cfcb0def?w=400" alt="Consulta veterinaria" class="img-base">
+              <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400" alt="Mascota saludable" class="img-sustituta">
+            </div>
+            <h3>Chequeo Veterinario</h3>
+            <p>Revisión general completa y desparasitación preventiva.</p>
+            <p class="precio">$40.00</p>
+            <button type="button" class="btn-producto" onclick="window.location.href='contactanos.html'">Agendar cita</button>
+          </td>
+          <td>
+            <div class="imagenes">
+              <img src="https://images.unsplash.com/photo-1545249390-6bdfa286032f?w=400" alt="Rascador para gatos" class="img-base">
+              <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400" alt="Gato descansando" class="img-sustituta">
+            </div>
+            <h3>Torre Rascador Gatos</h3>
+            <p>Estructura de sisal natural con cuevas y plataformas.</p>
+            <p class="precio">$75.00</p>
+            <button type="button" class="btn-producto" onclick="window.location.href='contactanos.html'">Agregar al carrito</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+
+  <!-- ==================== PIE DE PÁGINA COMPARTIDO (LAYOUT CSS) ==================== -->
+  <!-- Misma barra verde del encabezado con los nombres del equipo (Repetición) -->
+  <footer class="pie-pagina">
+    <p>Desarrollado por: Sebastián, Anaís, Alex y Zicri</p>
+  </footer>
+
+</body>
+</html>

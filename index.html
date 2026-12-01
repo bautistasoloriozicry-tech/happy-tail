@@ -1,0 +1,83 @@
+<!doctype html>
+<!-- =========================================================
+     PROYECTO FINAL - DISEÑO GRÁFICO  |  Happy Tail
+     Página: PRINCIPAL (index.html)
+     Bienvenida a la tienda. Este archivo SIEMPRE se llama index.html para que GitHub Pages lo abra primero.
+     ========================================================= -->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Happy Tail</title>
+  <!-- Hoja de estilos única del sitio -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+  <!-- ==================== ENCABEZADO COMPARTIDO EN LAS 4 PÁGINAS ==================== -->
+  <!-- Logo, nombre y eslogan idénticos en todas las páginas (Regla CARP: Repetición) -->
+  <header class="encabezado-principal">
+    <div class="contenedor-marca">
+      <!-- Al hacer clic en el logo o el nombre se regresa al Inicio -->
+      <a href="index.html">
+        <div class="marco-logo">
+          <img src="logo.jpg" alt="Logotipo de Happy Tail - Perro y gato formando un corazón" class="logo-empresa">
+        </div>
+        <div class="textos-marca">
+          <h1>Happy Tail</h1>
+          <p>Artículos y servicios premium para tu mascota</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- Menú de navegación hecho con una lista (ul/li); "activo" marca la página actual -->
+    <nav class="menu-navegacion" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html" class="activo">Inicio</a></li>
+        <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+        <li><a href="productos.html">Productos y Servicios</a></li>
+        <li><a href="contactanos.html">Contáctanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <!-- ==================== CONTENIDO: BIENVENIDA ==================== -->
+  <main class="contenedor-principal">
+
+    <!-- Tarjeta blanca igual a las de las demás páginas (Regla CARP: Repetición) -->
+    <section class="tarjeta-inicio">
+      <h2>¡Bienvenido a Happy Tail!</h2>
+      <p class="descripcion-seccion">
+        Encuentra todo lo que tu perro o gato necesita: camas, juguetes,
+        rascadores, alimento y servicios de cuidado, en un solo lugar.
+      </p>
+
+      <!-- Cada recuadro lleva a Productos y Servicios.
+           Títulos verde oscuro sobre fondo claro (Regla CARP: Contraste) -->
+      <div class="mascotas">
+        <a href="productos.html" class="recuadro-mascota">
+          <span class="icono" aria-hidden="true">🐶</span>
+          <h3>Perros</h3>
+          <p>Camas, juguetes, alimento y spa</p>
+        </a>
+        <a href="productos.html" class="recuadro-mascota">
+          <span class="icono" aria-hidden="true">🐱</span>
+          <h3>Gatos</h3>
+          <p>Rascadores, camas y chequeo veterinario</p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ==================== PIE DE PÁGINA COMPARTIDO (LAYOUT CSS) ==================== -->
+  <!-- Misma barra verde del encabezado con los nombres del equipo (Repetición) -->
+  <footer class="pie-pagina">
+    <p>Desarrollado por: Sebastián, Anaís, Alex y Zicri</p>
+  </footer>
+
+</body>
+</html>

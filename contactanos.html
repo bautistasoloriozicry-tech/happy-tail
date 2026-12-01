@@ -1,0 +1,151 @@
+<!doctype html>
+<!-- =========================================================
+     PROYECTO FINAL - DISEÑO GRÁFICO  |  Happy Tail
+     Página: CONTÁCTANOS (contactanos.html)
+     Formulario para solicitar productos o agendar servicios.
+     ========================================================= -->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contáctanos | Happy Tail</title>
+  <!-- Hoja de estilos única del sitio -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+  <!-- ==================== ENCABEZADO COMPARTIDO EN LAS 4 PÁGINAS ==================== -->
+  <!-- Logo, nombre y eslogan idénticos en todas las páginas (Regla CARP: Repetición) -->
+  <header class="encabezado-principal">
+    <div class="contenedor-marca">
+      <!-- Al hacer clic en el logo o el nombre se regresa al Inicio -->
+      <a href="index.html">
+        <div class="marco-logo">
+          <img src="logo.jpg" alt="Logotipo de Happy Tail - Perro y gato formando un corazón" class="logo-empresa">
+        </div>
+        <div class="textos-marca">
+          <h1>Happy Tail</h1>
+          <p>Artículos y servicios premium para tu mascota</p>
+        </div>
+      </a>
+    </div>
+
+    <!-- Menú de navegación hecho con una lista (ul/li); "activo" marca la página actual -->
+    <nav class="menu-navegacion" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+        <li><a href="productos.html">Productos y Servicios</a></li>
+        <li><a href="contactanos.html" class="activo">Contáctanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <!-- ==================== CONTENIDO: FORMULARIO DE CONTACTO ==================== -->
+  <main class="contenedor-principal">
+
+    <!-- Tarjeta blanca igual a las de las demás páginas (Regla CARP: Repetición) -->
+    <section class="tarjeta-contacto">
+      <h2>Contáctanos y Realiza tu Pedido</h2>
+      <p class="descripcion-seccion">
+        Completa el siguiente formulario para solicitar cualquiera de nuestros productos o agendar un servicio para tu mascota.
+      </p>
+
+      <!-- Formulario: "required" obliga a llenar cada campo antes de enviar.
+           GitHub Pages no puede recibir datos, así que al enviar se muestra
+           un mensaje de confirmación (ver el script al final). -->
+      <form action="#" class="formulario-contacto" id="formulario-pedido">
+
+        <!-- Cada etiqueta (label) va junto a su campo -->
+        <div class="grupo-campo">
+          <label for="nombre">Nombre del cliente:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ej. Alexander García" required>
+        </div>
+
+        <div class="grupo-campo">
+          <label for="celular">Celular:</label>
+          <input type="tel" id="celular" name="celular" placeholder="Ej. 443 123 4567" required>
+        </div>
+
+        <div class="grupo-campo">
+          <label for="correo">Mail (Correo electrónico):</label>
+          <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+        </div>
+
+        <!-- Lista desplegable con los mismos productos y precios del catálogo -->
+        <div class="grupo-campo">
+          <label for="servicio-producto">Tipo de servicio o producto:</label>
+          <select id="servicio-producto" name="servicio_producto" required>
+            <option value="" disabled selected>-- Selecciona un producto o servicio --</option>
+            <optgroup label="Productos">
+              <option value="alimento-organico">Alimento Orgánico Adulto ($45.00)</option>
+              <option value="cama-ortopedica">Cama Ortopédica Confort ($60.00)</option>
+              <option value="kit-juguetes">Kit Juguetes Interactivos ($22.00)</option>
+              <option value="torre-rascador">Torre Rascador Gatos ($75.00)</option>
+            </optgroup>
+            <optgroup label="Servicios">
+              <option value="spa-estetica">Servicio de Spa y Estética ($35.00)</option>
+              <option value="chequeo-veterinario">Chequeo Veterinario ($40.00)</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <div class="grupo-campo">
+          <label for="cantidad">Cantidad:</label>
+          <input type="number" id="cantidad" name="cantidad" min="1" max="50" value="1" required>
+        </div>
+
+        <!-- Formas de pago: botones de opción única agrupados en un recuadro -->
+        <fieldset class="grupo-pago">
+          <legend>Forma de pago:</legend>
+          <div class="opcion-radio">
+            <input type="radio" id="pago-tarjeta" name="forma_pago" value="tarjeta" checked>
+            <label for="pago-tarjeta">Tarjeta (Crédito / Débito)</label>
+          </div>
+          <div class="opcion-radio">
+            <input type="radio" id="pago-deposito" name="forma_pago" value="deposito">
+            <label for="pago-deposito">Depósito bancario</label>
+          </div>
+          <div class="opcion-radio">
+            <input type="radio" id="pago-oxxo" name="forma_pago" value="oxxo">
+            <label for="pago-oxxo">Pago en Oxxo</label>
+          </div>
+        </fieldset>
+
+        <!-- Botones de distinto color: naranja con letras oscuras y claro con
+             letras verdes (Regla CARP: Contraste) -->
+        <div class="grupo-botones">
+          <button type="submit" class="btn-enviar">Enviar Pedido</button>
+          <button type="reset" class="btn-borrar">Borrar Datos</button>
+        </div>
+
+        <!-- Mensaje de confirmación: aparece al enviar el pedido -->
+        <p class="mensaje-confirmacion" id="mensaje-confirmacion" role="status" hidden>
+          ¡Gracias! Recibimos tu pedido y te contactaremos por celular o correo para confirmarlo.
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+
+  <!-- ==================== PIE DE PÁGINA COMPARTIDO (LAYOUT CSS) ==================== -->
+  <!-- Misma barra verde del encabezado con los nombres del equipo (Repetición) -->
+  <footer class="pie-pagina">
+    <p>Desarrollado por: Sebastián, Anaís, Alex y Zicri</p>
+  </footer>
+
+  <!-- Al enviar el formulario muestra el mensaje de confirmación y limpia los campos -->
+  <script>
+    document.getElementById('formulario-pedido').addEventListener('submit', function (evento) {
+      evento.preventDefault();
+      document.getElementById('mensaje-confirmacion').hidden = false;
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
